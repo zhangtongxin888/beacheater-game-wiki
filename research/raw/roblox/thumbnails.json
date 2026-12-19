@@ -1,0 +1,28 @@
+{
+ "data": [
+  {
+   "universeId": 10779029179,
+   "error": null,
+   "thumbnails": [
+    {
+     "targetId": 90291325485582,
+     "state": "Completed",
+     "imageUrl": "https://tr.rbxcdn.com/180DAY-38df22e7d260ed20b8bb4db5abb1a931/768/432/Image/Png/noFilter",
+     "version": "TN3"
+    },
+    {
+     "targetId": 87489248024980,
+     "state": "Completed",
+     "imageUrl": "https://tr.rbxcdn.com/180DAY-0ddf871e43db5bcf31f6f535d903bdbe/768/432/Image/Png/noFilter",
+     "version": "TN3"
+    },
+    {
+     "targetId": 100191284849972,
+     "state": "Completed",
+     "imageUrl": "https://tr.rbxcdn.com/180DAY-bbb616f0a8943a52e349122bea63a57a/768/432/Image/Png/noFilter",
+     "version": "TN3"
+    }
+   ]
+  }
+ ]
+}

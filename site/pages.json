@@ -1,0 +1,223 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "Be a Cheater FPS",
+      "Be a Cheater wiki",
+      "Be a Cheater roblox guide"
+    ]
+  },
+  {
+    "url": "/codes/",
+    "type": "codes",
+    "section": "start",
+    "nav": "Codes",
+    "aliases": [
+      "active codes",
+      "promo codes"
+    ],
+    "query": [
+      "Be a Cheater codes",
+      "Be a Cheater roblox codes"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beginner Guide",
+    "aliases": [
+      "how to play",
+      "starter tips"
+    ],
+    "query": [
+      "Be a Cheater beginner guide",
+      "how to play Be a Cheater roblox"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "Be a Cheater updates",
+      "Be a Cheater patch notes"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "Be a Cheater roblox link",
+      "Kaboom Studios roblox group"
+    ]
+  },
+  {
+    "url": "/cheats-upgrade-tree/",
+    "type": "hub",
+    "section": "mechanics",
+    "nav": "Cheat Upgrade Tree",
+    "aliases": [
+      "aimbot",
+      "chams",
+      "fly hack",
+      "speedhack",
+      "piercing bullets"
+    ],
+    "query": [
+      "Be a Cheater upgrade tree",
+      "best cheats in Be a Cheater roblox"
+    ]
+  },
+  {
+    "url": "/deathmatch-and-ranks/",
+    "type": "guide",
+    "section": "mechanics",
+    "nav": "Deathmatch & Ranks",
+    "aliases": [
+      "Unranked to Master",
+      "rainbow bots",
+      "killstreak nuke"
+    ],
+    "query": [
+      "Be a Cheater ranks",
+      "Be a Cheater rainbow bots",
+      "Be a Cheater nuke"
+    ]
+  },
+  {
+    "url": "/duels-guide/",
+    "type": "guide",
+    "section": "mechanics",
+    "nav": "Duels Guide",
+    "aliases": [
+      "first duel",
+      "0-4 comeback"
+    ],
+    "query": [
+      "Be a Cheater duel guide",
+      "how to win duels Be a Cheater"
+    ]
+  },
+  {
+    "url": "/new-alt-and-keys/",
+    "type": "guide",
+    "section": "mechanics",
+    "nav": "New Alt & Keys",
+    "aliases": [
+      "New Alt ban",
+      "Keys",
+      "Auto-Farm",
+      "Botnet"
+    ],
+    "query": [
+      "Be a Cheater New Alt",
+      "Be a Cheater keys guide",
+      "Be a Cheater Botnet"
+    ]
+  },
+  {
+    "url": "/weapons-and-loadout/",
+    "type": "hub",
+    "section": "gear",
+    "nav": "Weapons & Loadout",
+    "aliases": [
+      "Admin Gun",
+      "Heavy Rifle",
+      "Negev",
+      "Auto-Sniper",
+      "Air-Scout",
+      "Revolver"
+    ],
+    "query": [
+      "Be a Cheater weapons",
+      "best gun in Be a Cheater roblox"
+    ]
+  },
+  {
+    "url": "/cheat-pass-and-skins/",
+    "type": "guide",
+    "section": "gear",
+    "nav": "Cheat Pass & Skins",
+    "aliases": [
+      "Season 1",
+      "Zero Day skin",
+      "skin evolution",
+      "StatTrack"
+    ],
+    "query": [
+      "Be a Cheater Cheat Pass",
+      "Be a Cheater skin evolution"
+    ]
+  },
+  {
+    "url": "/script-compiler/",
+    "type": "guide",
+    "section": "gear",
+    "nav": "Script Compiler",
+    "aliases": [
+      "Overclock",
+      "Batch Compile",
+      "Zero-Day rarity"
+    ],
+    "query": [
+      "Be a Cheater Script Compiler",
+      "Be a Cheater Overclock"
+    ]
+  },
+  {
+    "url": "/game-passes/",
+    "type": "hub",
+    "section": "gear",
+    "nav": "Game Passes",
+    "aliases": [
+      "VIP Client",
+      "Key Doubler",
+      "Client Designer"
+    ],
+    "query": [
+      "Be a Cheater game passes",
+      "best Be a Cheater game pass"
+    ]
+  },
+  {
+    "url": "/badges/",
+    "type": "hub",
+    "section": "reference",
+    "nav": "Badges",
+    "aliases": [
+      "Gaming Chair",
+      "Just Toggled On",
+      "Wrong Button",
+      "Factory Settings"
+    ],
+    "query": [
+      "Be a Cheater badges",
+      "how to get Just Toggled On badge"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "reference",
+    "nav": "FAQ",
+    "query": [
+      "Be a Cheater FAQ",
+      "is Be a Cheater PvE"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy Policy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms of Use"
+  }
+]

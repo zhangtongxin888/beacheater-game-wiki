@@ -1,0 +1,171 @@
+{
+ "kind": "badges",
+ "label": "Badges",
+ "checked": "2026-12-18",
+ "columns": [
+  {
+   "key": "description",
+   "label": "How to earn"
+  },
+  {
+   "key": "awarded",
+   "label": "Times awarded"
+  },
+  {
+   "key": "awarded_past_day",
+   "label": "Awarded yesterday"
+  }
+ ],
+ "items": [
+  {
+   "id": "gaming-chair",
+   "name": "Gaming Chair",
+   "description": "Won a match. Must be the chair.",
+   "awarded": 800287,
+   "awarded_past_day": 377409,
+   "created": "2026-11-27",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/829143904567260",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "just-once",
+   "name": "Just Once",
+   "description": "Bought your first cheat. Only to try it out.",
+   "awarded": 802800,
+   "awarded_past_day": 377017,
+   "created": "2026-11-27",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/527854568447988",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "mass-reported",
+   "name": "Mass Reported",
+   "description": "Five kills without dying. The reports are coming in.",
+   "awarded": 751333,
+   "awarded_past_day": 355770,
+   "created": "2026-11-27",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/892501120351571",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "pay-to-win",
+   "name": "Pay to Win",
+   "description": "Bought a new gun. It was the gun, not you.",
+   "awarded": 283396,
+   "awarded_past_day": 141038,
+   "created": "2026-11-27",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/1121167568118263",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "just-warming-up",
+   "name": "Just Warming Up",
+   "description": "Finished your first match. Totally legit so far.",
+   "awarded": 804583,
+   "awarded_past_day": 379711,
+   "created": "2026-11-27",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/3818682896185986",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "factory-settings",
+   "name": "Factory Settings",
+   "description": "Fully evolved a skin. It came like that.",
+   "awarded": 674,
+   "awarded_past_day": 656,
+   "created": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/296000499345244",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "good-headphones",
+   "name": "Good Headphones",
+   "description": "Killed an enemy through a wall. I heard him blink.",
+   "awarded": 36781,
+   "awarded_past_day": 36087,
+   "created": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/2132641301265252",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "just-toggled-on",
+   "name": "Just Toggled On",
+   "description": "Won a Duel after trailing 0-4. Found my keybind.",
+   "awarded": 58,
+   "awarded_past_day": 57,
+   "created": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/1497789005921141",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "never-played-before",
+   "name": "Never Played Before",
+   "description": "Started your first New Alt. How do I move?",
+   "awarded": 50575,
+   "awarded_past_day": 49635,
+   "created": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/184234381030998",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "wrong-button",
+   "name": "Wrong Button",
+   "description": "Set off your first killstreak nuke. I was trying to reload.",
+   "awarded": 4585,
+   "awarded_past_day": 4462,
+   "created": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/1877290222023374",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "previousPageCursor": null,
+ "nextPageCursor": null,
+ "data": [
+  {
+   "id": 829143904567260,
+   "name": "Gaming Chair",
+   "description": "Won a match. Must be the chair.",
+   "displayName": "Gaming Chair",
+   "displayDescription": "Won a match. Must be the chair.",
+   "enabled": true,
+   "iconImageId": 121024003671944,
+   "displayIconImageId": 121024003671944,
+   "created": "2026-11-27T13:38:44.016+00:00",
+   "updated": "2026-11-27T13:44:29.096+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 377409,
+    "awardedCount": 800287,
+    "winRatePercentage": 1.0
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 527854568447988,
+   "name": "Just Once",
+   "description": "Bought your first cheat. Only to try it out.",
+   "displayName": "Just Once",
+   "displayDescription": "Bought your first cheat. Only to try it out.",
+   "enabled": true,
+   "iconImageId": 73446134802195,
+   "displayIconImageId": 73446134802195,
+   "created": "2026-11-27T13:38:44.915+00:00",
+   "updated": "2026-11-27T13:44:29.895+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 377017,
+    "awardedCount": 802800,
+    "winRatePercentage": 1.0
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 892501120351571,
+   "name": "Mass Reported",
+   "description": "Five kills without dying. The reports are coming in.",
+   "displayName": "Mass Reported",
+   "displayDescription": "Five kills without dying. The reports are coming in.",
+   "enabled": true,
+   "iconImageId": 117816190883303,
+   "displayIconImageId": 117816190883303,
+   "created": "2026-11-27T13:38:45.828+00:00",
+   "updated": "2026-11-27T13:44:30.761+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 355770,
+    "awardedCount": 751333,
+    "winRatePercentage": 1.0
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 1121167568118263,
+   "name": "Pay to Win",
+   "description": "Bought a new gun. It was the gun, not you.",
+   "displayName": "Pay to Win",
+   "displayDescription": "Bought a new gun. It was the gun, not you.",
+   "enabled": true,
+   "iconImageId": 97060483353140,
+   "displayIconImageId": 97060483353140,
+   "created": "2026-11-27T13:38:46.723+00:00",
+   "updated": "2026-11-27T13:44:31.536+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 141038,
+    "awardedCount": 283396,
+    "winRatePercentage": 0.757
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 3818682896185986,
+   "name": "Just Warming Up",
+   "description": "Finished your first match. Totally legit so far.",
+   "displayName": "Just Warming Up",
+   "displayDescription": "Finished your first match. Totally legit so far.",
+   "enabled": true,
+   "iconImageId": 86480439896938,
+   "displayIconImageId": 86480439896938,
+   "created": "2026-11-27T13:38:47.619+00:00",
+   "updated": "2026-11-27T13:44:32.298+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 379711,
+    "awardedCount": 804583,
+    "winRatePercentage": 1.0
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 296000499345244,
+   "name": "Factory Settings",
+   "description": "Fully evolved a skin. It came like that.",
+   "displayName": "Factory Settings",
+   "displayDescription": "Fully evolved a skin. It came like that.",
+   "enabled": true,
+   "iconImageId": 85559560370222,
+   "displayIconImageId": 85559560370222,
+   "created": "2026-12-17T16:01:14.538+00:00",
+   "updated": "2026-12-18T14:50:27.646+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 656,
+    "awardedCount": 674,
+    "winRatePercentage": 0.004
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 2132641301265252,
+   "name": "Good Headphones",
+   "description": "Killed an enemy through a wall. I heard him blink.",
+   "displayName": "Good Headphones",
+   "displayDescription": "Killed an enemy through a wall. I heard him blink.",
+   "enabled": true,
+   "iconImageId": 97751683508329,
+   "displayIconImageId": 97751683508329,
+   "created": "2026-12-17T16:01:15.252+00:00",
+   "updated": "2026-12-17T16:01:15.252+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 36087,
+    "awardedCount": 36781,
+    "winRatePercentage": 0.194
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 1497789005921141,
+   "name": "Just Toggled On",
+   "description": "Won a Duel after trailing 0-4. Found my keybind.",
+   "displayName": "Just Toggled On",
+   "displayDescription": "Won a Duel after trailing 0-4. Found my keybind.",
+   "enabled": true,
+   "iconImageId": 123936784035154,
+   "displayIconImageId": 123936784035154,
+   "created": "2026-12-17T16:01:16.021+00:00",
+   "updated": "2026-12-17T16:01:16.021+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 57,
+    "awardedCount": 58,
+    "winRatePercentage": 0.0
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 184234381030998,
+   "name": "Never Played Before",
+   "description": "Started your first New Alt. How do I move?",
+   "displayName": "Never Played Before",
+   "displayDescription": "Started your first New Alt. How do I move?",
+   "enabled": true,
+   "iconImageId": 103624725554357,
+   "displayIconImageId": 103624725554357,
+   "created": "2026-12-17T16:01:16.822+00:00",
+   "updated": "2026-12-17T16:01:16.822+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 49635,
+    "awardedCount": 50575,
+    "winRatePercentage": 0.266
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  },
+  {
+   "id": 1877290222023374,
+   "name": "Wrong Button",
+   "description": "Set off your first killstreak nuke. I was trying to reload.",
+   "displayName": "Wrong Button",
+   "displayDescription": "Set off your first killstreak nuke. I was trying to reload.",
+   "enabled": true,
+   "iconImageId": 72306970852228,
+   "displayIconImageId": 72306970852228,
+   "created": "2026-12-17T16:01:17.612+00:00",
+   "updated": "2026-12-17T16:01:17.612+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 4462,
+    "awardedCount": 4585,
+    "winRatePercentage": 0.024
+   },
+   "awardingUniverse": {
+    "id": 10779029179,
+    "name": "Be a Cheater [FPS]",
+    "rootPlaceId": 87138572800156
+   }
+  }
+ ]
+}

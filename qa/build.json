@@ -1,0 +1,127 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 353,
+   "links": 9,
+   "tables": 0
+  },
+  {
+   "url": "/codes/",
+   "type": "codes",
+   "words": 310,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 390,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 301,
+   "links": 8,
+   "tables": 0
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 161,
+   "links": 3,
+   "tables": 0
+  },
+  {
+   "url": "/cheats-upgrade-tree/",
+   "type": "hub",
+   "words": 464,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/deathmatch-and-ranks/",
+   "type": "guide",
+   "words": 390,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/duels-guide/",
+   "type": "guide",
+   "words": 318,
+   "links": 3,
+   "tables": 0
+  },
+  {
+   "url": "/new-alt-and-keys/",
+   "type": "guide",
+   "words": 342,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/weapons-and-loadout/",
+   "type": "hub",
+   "words": 437,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/cheat-pass-and-skins/",
+   "type": "guide",
+   "words": 358,
+   "links": 4,
+   "tables": 0
+  },
+  {
+   "url": "/script-compiler/",
+   "type": "guide",
+   "words": 292,
+   "links": 4,
+   "tables": 0
+  },
+  {
+   "url": "/game-passes/",
+   "type": "hub",
+   "words": 793,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/badges/",
+   "type": "hub",
+   "words": 418,
+   "links": 7,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 341,
+   "links": 9,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 228,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 188,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": [
+  "/script-compiler/: 292 words (aim for 400 to 900)"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Be a Cheater [FPS] Wiki",
+  "game": "Be a Cheater [FPS]",
+  "platform": "Roblox",
+  "base_url": "https://beacheater-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-18",
+  "tagline": "Independent Roblox guide to Kaboom Studios.'s PvE FPS: cheat upgrade tree, Deathmatch ranks, duels, New Alt bans, weapons, Script Compiler, all 16 game passes, and 10 official badges.",
+  "theme": {
+    "preset": "steel",
+    "colors": {
+      "accent": "#5bc1b0",
+      "accent_ink": "#091316",
+      "accent2": "#73a3cb",
+      "link": "#73d6c6"
+    },
+    "fonts": {
+      "display": "rajdhani",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/roblox/icon.png",
+  "hero": {
+    "image": "assets/roblox/thumb-1.png",
+    "image_alt": "Be a Cheater [FPS] Roblox PvE shooter gameplay scene",
+    "layout": "overlay",
+    "quote": "Fight bots in an FPS where cheats are your upgrades—unlock aimbot, chams, wallbang bullets, and fly hack while climbing from Unranked to Master.",
+    "badges": [
+      {
+        "auto": "playing"
+      },
+      {
+        "auto": "visits"
+      },
+      {
+        "auto": "like_ratio"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Codes Status",
+        "url": "/codes/"
+      },
+      {
+        "label": "Cheat Upgrade Tree",
+        "url": "/cheats-upgrade-tree/"
+      },
+      {
+        "label": "Weapons & Loadout",
+        "url": "/weapons-and-loadout/"
+      },
+      {
+        "label": "All 16 Game Passes",
+        "url": "/game-passes/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Start Here",
+      "blurb": "Code status, beginner progression from your first Duel into Deathmatch, recent updates, and official Roblox links.",
+      "image": "assets/roblox/thumb-1.png"
+    },
+    {
+      "id": "mechanics",
+      "label": "Cheats, Ranks & Prestige",
+      "blurb": "Cheat upgrade tree priorities, Unranked to Master Deathmatch climbing, Duels, Killstreak Nukes, Rainbow Bots, and New Alt ban resets.",
+      "image": "assets/roblox/thumb-2.png"
+    },
+    {
+      "id": "gear",
+      "label": "Weapons, Pass & Compiler",
+      "blurb": "Weapon slots and gun comparison, Season 1 Cheat Pass and skin evolution, Script Compiler mechanics, and all 16 official game passes.",
+      "image": "assets/roblox/thumb-3.png"
+    },
+    {
+      "id": "reference",
+      "label": "Badges & FAQ",
+      "blurb": "All 10 official Roblox badges with unlock tips and answers to the most common Be a Cheater [FPS] questions.",
+      "image": "assets/roblox/icon.png"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/codes/",
+      "/cheats-upgrade-tree/",
+      "/beginner-guide/",
+      "/weapons-and-loadout/",
+      "/deathmatch-and-ranks/",
+      "/new-alt-and-keys/",
+      "/game-passes/",
+      "/cheat-pass-and-skins/",
+      "/script-compiler/",
+      "/badges/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Roblox",
+      "Kaboom Studios."
+    ]
+  }
+}

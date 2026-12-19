@@ -1,0 +1,27 @@
+{
+ "id": 1026301506,
+ "name": "Kaboom Studios.",
+ "description": "",
+ "owner": {
+  "hasVerifiedBadge": true,
+  "userId": 67703191,
+  "username": "Dvitash12345",
+  "displayName": "Dvi"
+ },
+ "shout": null,
+ "memberCount": 75986,
+ "isBuildersClubOnly": false,
+ "publicEntryAllowed": true,
+ "hasVerifiedBadge": false,
+ "hasSocialModules": true,
+ "communityTier": {
+  "groupId": 1026301506,
+  "currentTier": 3,
+  "previousTier": 2,
+  "tierUpdatedTime": "2026-12-15T00:08:07.087Z",
+  "lastEvaluatedTime": "2026-12-15T00:08:07.087Z",
+  "capabilities": {
+   "isEligibleForUnrestrictedMessages": false
+  }
+ }
+}

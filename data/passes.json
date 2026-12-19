@@ -1,0 +1,241 @@
+{
+ "kind": "passes",
+ "label": "Game passes",
+ "checked": "2026-12-18",
+ "columns": [
+  {
+   "key": "price",
+   "label": "Robux"
+  },
+  {
+   "key": "description",
+   "label": "What it does"
+  }
+ ],
+ "items": [
+  {
+   "id": "admin-gun",
+   "name": "Admin Gun",
+   "price": 149,
+   "for_sale": true,
+   "description": "Admin powers in a full-auto pistol, yours for good in the Power slot. One headshot kills, three body shots kill, no damage drop-off, every kill bursts into confetti, and chat announces each kill as [ADMIN].",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "cheat-pass",
+   "name": "Cheat Pass",
+   "price": 149,
+   "for_sale": true,
+   "description": "Season 1 Premium track: a second reward on every Cheat Pass tier, including every tier you already reached. Tier 1 pays at once: the Zero Day skin and 60 min of x2 credits.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "key-doubler",
+   "name": "Key Doubler",
+   "price": 349,
+   "for_sale": true,
+   "description": "Every New Alt ban pays 2x Keys, for good. With 2x Keys on This Ban on top, that ban pays 2.5x.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "vip-client",
+   "name": "VIP Client",
+   "price": 39,
+   "for_sale": true,
+   "description": "VIP CLIENT for good: +50% credits and +50% Cheat Pass XP from every match, an exclusive gold Kill Effect and Tracer, a free case every day, and a gold [VIP] tag in chat, the kill feed, parties and duels.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "auto-sniper",
+   "name": "Auto-Sniper",
+   "price": 699,
+   "for_sale": true,
+   "description": "A scoped auto sniper, yours for good. It fires as fast as you click.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "heavy-rifle",
+   "name": "Heavy Rifle",
+   "price": 299,
+   "for_sale": true,
+   "description": "A battle rifle that hits twice as hard as the Assault Rifle, yours for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "negev",
+   "name": "Negev",
+   "price": 499,
+   "for_sale": true,
+   "description": "An 80-round belt-fed LMG, yours for good. Its spread tightens into a laser as you hold fire.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "botnet",
+   "name": "Botnet",
+   "price": 199,
+   "for_sale": true,
+   "description": "Your Auto-Farm runs on a botnet: 1.5x the rate and 4 more hours while you're away.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "revolver",
+   "name": "Revolver",
+   "price": 199,
+   "for_sale": true,
+   "description": "A classic six-shooter for your Sidearm slot, yours for good. Heavy rounds that hit like a rifle.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "air-scout",
+   "name": "Air-Scout",
+   "price": 399,
+   "for_sale": true,
+   "description": "A light scoped bolt sniper, yours for good. It stays dead accurate in mid-air.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "stattrack-designer",
+   "name": "StatTrack Designer",
+   "price": 99,
+   "for_sale": true,
+   "description": "Design your own StatTrack counter: font, colours, border, tick, streak and milestone effects. Apply and save looks on any copy that counts kills. Cosmetic only: never changes your kill count.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "client-designer",
+   "name": "Client Designer",
+   "price": 199,
+   "for_sale": true,
+   "description": "Design your own cheat client for good: pick every colour, motion, line weight and font of your lock-on, FOV ring, boxes, chams and hitbox, and save 5 looks. Cosmetic only, no power.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "script-slot-2",
+   "name": "Script Slot 2",
+   "price": null,
+   "for_sale": false,
+   "description": "A second equipped slot in the Script Compiler: two compiled scripts run at once, for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "10x-overclock",
+   "name": "10x Overclock",
+   "price": null,
+   "for_sale": false,
+   "description": "Unlocks the 10x stop on the Script Compiler's Overclock slider: 25x the credits per compile for 8x the luck on Epic and up.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "batch-compile",
+   "name": "Batch Compile",
+   "price": null,
+   "for_sale": false,
+   "description": "Compile five scripts in one press in the Script Compiler, and auto-salvage everything under the rarity you pick.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "lucky-compiler",
+   "name": "Lucky Compiler",
+   "price": null,
+   "for_sale": false,
+   "description": "2x Epic, Legendary, Mythic and Zero-Day odds on every Script Compiler compile, for good.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/87138572800156",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "query": "Be a Cheater codes",
+    "type": "兑换码",
+    "source": "roblox-topics",
+    "priority": 1
+  },
+  {
+    "query": "Be a Cheater best cheats upgrade tree",
+    "type": "操作",
+    "source": "official-description",
+    "priority": 1
+  },
+  {
+    "query": "Be a Cheater weapons best gun",
+    "type": "购买决策",
+    "source": "passes-api",
+    "priority": 1
+  },
+  {
+    "query": "Be a Cheater game passes worth it",
+    "type": "购买决策",
+    "source": "passes-api",
+    "priority": 1
+  },
+  {
+    "query": "Be a Cheater Deathmatch ranks Unranked to Master",
+    "type": "进度",
+    "source": "official-description",
+    "priority": 1
+  },
+  {
+    "query": "Be a Cheater New Alt keys guide",
+    "type": "操作",
+    "source": "badges-and-passes",
+    "priority": 2
+  },
+  {
+    "query": "Be a Cheater badges guide",
+    "type": "查表",
+    "source": "badges-api",
+    "priority": 2
+  },
+  {
+    "query": "Be a Cheater Script Compiler guide",
+    "type": "操作",
+    "source": "passes-api",
+    "priority": 2
+  },
+  {
+    "query": "Be a Cheater Cheat Pass Season 1",
+    "type": "购买决策",
+    "source": "passes-api",
+    "priority": 2
+  }
+]
