@@ -1,16 +1,16 @@
 {
-  "status": "pending",
+  "status": "live",
   "network": "adsterra",
   "units": {
     "popunder": {
-      "enabled": false,
-      "src": "",
+      "enabled": true,
+      "src": "https://abscloud.org/1/015a80d25555c05aeb6327aa998236f0",
       "delay_ms": 0,
-      "daily_cap": 0
+      "daily_cap": 3
     },
     "social_bar": {
-      "enabled": false,
-      "src": "",
+      "enabled": true,
+      "src": "https://bauval.org/14/05f08f1d1b1acb55c3fe4f2d5642148d",
       "delay_ms": 4000,
       "daily_cap": 3
     }
